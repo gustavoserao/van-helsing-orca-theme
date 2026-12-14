@@ -3,7 +3,7 @@
   "id": "van-helsing-orca-theme",
   "publisher": "gustavoserao",
   "name": "Van Helsing Orca Theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A dark theme for Orca with slate surfaces, violet focus, and cool cyan links. Includes editor syntax highlighting and a matching terminal palette.",
   "author": {
     "name": "Gustavo Serão"

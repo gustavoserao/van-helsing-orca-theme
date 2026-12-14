@@ -11,7 +11,7 @@ Requires Orca **1.4.246** or later.
 In **Settings → Plugins**, search for **Van Helsing Orca Theme** with the community marketplace enabled. You can also install the tagged release directly:
 
 ```sh
-orca plugin install gustavoserao/van-helsing-orca-theme@v1.0.0
+orca plugin install gustavoserao/van-helsing-orca-theme@v1.0.1
 ```
 
 In **Settings → Appearance**, select **Van Helsing Orca Theme** as the dark app theme. The editor follows the app theme by default. Select **Van Helsing Orca Theme** in the terminal theme picker to apply the ANSI palette.
