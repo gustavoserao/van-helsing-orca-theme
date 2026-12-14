@@ -1,0 +1,52 @@
+{
+  "manifestVersion": 2,
+  "id": "van-helsing-orca-theme",
+  "publisher": "gustavoserao",
+  "name": "Van Helsing Orca Theme",
+  "version": "1.0.0",
+  "description": "A dark theme for Orca with slate surfaces, violet focus, and cool cyan links. Includes editor syntax highlighting and a matching terminal palette.",
+  "author": {
+    "name": "Gustavo Serão"
+  },
+  "repository": "https://github.com/gustavoserao/van-helsing-orca-theme",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "van-helsing-dark",
+        "title": "Van Helsing Orca Theme",
+        "path": "themes/dark.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "van-helsing-terminal",
+        "title": "Van Helsing Orca Theme",
+        "path": "themes/terminal.json"
+      }
+    ]
+  },
+  "icon": "media/icon.webp",
+  "cover": {
+    "path": "media/cover.webp",
+    "alt": "Van Helsing Orca Theme title, color swatches, and an Orca editor preview"
+  },
+  "screenshots": [
+    {
+      "path": "media/editor.webp",
+      "alt": "Orca editor with a TypeScript example and the fictional Atlas and Harbor projects",
+      "caption": "Editor and workspaces",
+      "theme": "dark"
+    },
+    {
+      "path": "media/terminal.webp",
+      "alt": "Orca terminal with colorized sample test results and Git status",
+      "caption": "Matching ANSI terminal palette",
+      "theme": "dark"
+    }
+  ]
+}
